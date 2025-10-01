@@ -1,1 +1,1 @@
-Este es otro fichero de texto
+Este es otro fichero de texto con un cambio en master
