@@ -1,1 +1,3 @@
-Este es otro fichero de texto con un cambio en master
+Este es otro fichero de texto
+Este es un cambio en master
+Este es un cambio en rama
